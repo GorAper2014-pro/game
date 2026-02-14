@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f1dede;
+}
+#gameArea{
+    width: 600px;
+    height: 600px;
+    background-color: #ca9e9e;
+    border: 2px solid grey;
+    margin: 30px auto;
+    position: relative;
+}
+#box{
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+button{
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+h1, h2{
+    color: rgba(0,0,0,0.756);
+}
+span{
+    color: goldenrod;
+}
+i{
+    color: goldenrod;
+}
